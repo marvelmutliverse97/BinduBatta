@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 com\example\springhello\SpringHelloApplication.class
 com\example\springhello\WelcomeController.class
+=======
+com\example\App.class
+>>>>>>> 101b124d5537043d633d57e73fb9ae1a0f5186e8
